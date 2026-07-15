@@ -4,8 +4,7 @@
 An Interactive Excel Dashboard** analyzing the sales, marketing, and operations data of the Looker eCommerce platform. The goal is to transform raw data into actionable business insights.
 
 💾 Download Project Files
-👉 [Click here to download the full interactive Excel File (ZIP)]((https://drive.google.com/file/d/1qsjg6hD9kgzA1P_TKMxH1ba5YLRpxCAf/view?usp=drive_link))**
-
+👉 [Click here to download the full interactive Excel File (ZIP)]https://drive.google.com/file/d/1qsjg6hD9kgzAlP_TKMxH1ba5YLRpxCAf/view?usp=drive_link
 ---
 
  💡 Key Insights Included:
