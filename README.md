@@ -9,7 +9,7 @@ An Interactive Excel Dashboard** analyzing the sales, marketing, and operations 
 
  💡 Key Insights Included:
 Financial & Sales Performance: Tracked total revenue ($10.8M) with a healthy gross profit margin of 51.91%.
-Marketing & User Behavior
+Marketing & User Behavior .     
 Operations & Demographics: Analyzed top-selling countries (e.g., China and USA) to guide future marketing campaigns.
 
  Tools Used:
