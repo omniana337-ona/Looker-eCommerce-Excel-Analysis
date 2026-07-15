@@ -16,4 +16,8 @@ Operations & Demographics: Analyzed top-selling countries (e.g., China and USA) 
 * Microsoft Excel (Power Pivot, Data Modeling, Pivot Tables, Slicers).
 📷 Dashboard Preview :
 <img width="559" height="510" alt="Screenshot 2026-07-15 021919" src="https://github.com/user-attachments/assets/bb3ebd2a-13db-4a57-91a9-c8c533dcd692" />
+<img width="901" height="485" alt="Screenshot 2026-07-15 022438" src="https://github.com/user-attachments/assets/e548434c-c019-4ce2-8a77-39712675d582" />
+<img width="907" height="510" alt="Screenshot 2026-07-15 030928" src="https://github.com/user-attachments/assets/35f0decb-288c-4f2c-b705-3adaab7d4e00" />
+<img width="1347" height="461" alt="Screenshot 2026-07-15 202137" src="https://github.com/user-attachments/assets/00fb4628-7986-46b1-bc78-78d7720d8386" />
+
 
